@@ -2,7 +2,7 @@
 
 Web estática (HTML y CSS, sin JavaScript, sin cookies, sin recursos de otros dominios) con la política de privacidad de Fumidori.
 
-**Publicada en:** https://john141423.github.io/fumidori-privacy/ (inglés: https://john141423.github.io/fumidori-privacy/en/), desde el repositorio público https://github.com/john141423/fumidori-privacy (GitHub Pages, rama `main`, carpeta raíz).
+**Publicada en:** https://fumidori-app.github.io/privacy/ (inglés: https://fumidori-app.github.io/privacy/en/), desde el repositorio público https://github.com/fumidori-app/privacy (GitHub Pages, rama `main`, carpeta raíz).
 
 ## Qué hay aquí
 
@@ -41,7 +41,7 @@ Desde la carpeta del proyecto:
 1. `npm run privacidad` (regenera la web a partir de los `.md`).
 2. Guarda los cambios en git (commit).
 3. `npm run privacidad:publicar`: sube `privacy-website/` al repositorio `fumidori-privacy` con un commit firmado como «Fumidori <fumidori.app@gmail.com>» (para no publicar tu correo personal). La primera vez en un ordenador nuevo, Git te pedirá iniciar sesión en GitHub en el navegador.
-4. Espera uno o dos minutos y comprueba https://john141423.github.io/fumidori-privacy/
+4. Espera uno o dos minutos y comprueba https://fumidori-app.github.io/privacy/
 
 La dirección no cambia, así que no hay que tocar la app ni Play Console.
 
